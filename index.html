@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sederhana Jarvis</title>
+    <style>
+        /* CSS untuk mempercantik tampilan */
+        :root {
+            --primary-color: #3b82f6; /* Warna biru modern */
+            --bg-color: #f1f5f9;
+            --text-color: #334155;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Bagian Header / Kepala halaman */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: -0.025em;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-top: 0.5rem;
+        }
+
+        /* Wadah konten utama */
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Desain kartu untuk konten */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #1e293b;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Desain Tombol */
+        button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-top: 1rem;
+        }
+
+        button:hover {
+            background-color: #2563eb;
+        }
+
+        /* Tempat pesan interaktif */
+        #pesan-interaktif {
+            margin-top: 1rem;
+            font-weight: 500;
+            color: #10b981; /* Warna hijau sukses */
+            min-height: 24px;
+        }
+
+        /* Bagian Footer / Kaki halaman */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsivitas untuk layar HP */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Halo, Jarvis!</h1>
+        <p>Selamat datang di website HTML sederhana pertamamu.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2>Tentang Website Ini</h2>
+            <p>Website ini dibangun menggunakan <strong>HTML murni</strong> (HyperText Markup Language) yang merupakan kerangka dasar dari setiap halaman web. Untuk membuatnya terlihat rapi dan modern di perangkat apapun, ditambahkan sedikit gaya menggunakan CSS di bagian atas kode.</p>
+        </section>
+
+        <section class="card">
+            <h2>Interaksi Dasar</h2>
+            <p>Meskipun sederhana, website bisa menjadi interaktif! Coba klik tombol di bawah ini untuk melihat contoh penggunaan JavaScript sederhana.</p>
+            <button onclick="sapaJarvis()">Klik Saya</button>
+            <div id="pesan-interaktif"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dibuat khusus untuk Jarvis dari Semarang.</p>
+    </footer>
+
+    <!-- JavaScript untuk interaksi tombol -->
+    <script>
+        function sapaJarvis() {
+            const elemenPesan = document.getElementById('pesan-interaktif');
+            elemenPesan.textContent = "Salam hangat dari asisten AI Anda! Semoga harimu di Semarang menyenangkan.";
+            
+            // Animasi sederhana
+            elemenPesan.style.opacity = '0';
+            setTimeout(() => {
+                elemenPesan.style.transition = 'opacity 0.5s ease';
+                elemenPesan.style.opacity = '1';
+            }, 50);
+        }
+    </script>
+
+</body>
+</html>
